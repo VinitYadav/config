@@ -1,8 +1,0 @@
-{
-  "status": 200,
-  "data": {
-      "name": "stumpline",
-      "baseUrl":"http://v71.06f.mytemp.website/stumpline/",
-      "imagePath":"http://v71.06f.mytemp.website/stumpline/"
-    }
-}
